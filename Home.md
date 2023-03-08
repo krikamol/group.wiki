@@ -3,7 +3,7 @@ Welcome to the reading group wiki!
 This is where we organise our reading group materials and presentations.
 
 Time: Biweekly on Tuesday 3pm-4.30pm <br>
-Location: TBD <br>
+Location: Room 2.01 & Zoom ([https://cispa-de.zoom.us/j/3201305684?pwd=VWFoWWJBK25iK21zRzRNRHhJOGtyZz09])
 Organiser: Alan <br>
 
 | Date | Speaker | Paper | Link |
